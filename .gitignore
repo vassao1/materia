@@ -1,0 +1,20 @@
+# Segredos e ambiente local
+.env
+volume/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+sample.txt
+
+# Lambdas (builds e pacotes zip)
+lambdas/*/build/
+*.zip
+
+# Terraform (estado local e cache de providers)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
